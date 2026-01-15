@@ -1,0 +1,74 @@
+{
+  "metadata": {
+    "accession": "Q99405",
+    "id": "PRTM_SHOC1",
+    "source_organism": {
+      "taxId": "66692",
+      "scientificName": "Shouchella clausii (strain KSM-K16)",
+      "fullName": "Shouchella clausii (strain KSM-K16)"
+    },
+    "name": "M-protease",
+    "description": [
+      "Alkaline serine protease that cleaves various substrates, including N-succinyl-Ala-Ala-Pro-Phe-pNA, N-succinyl-Ala-Ala-Pro-MetpNA, oxidized insulin B chain, casein, hemoglobin and scleroproteins, such as keratin, alpha-keratin and elastin"
+    ],
+    "length": 380,
+    "sequence": "MKKPLGKIVASTALLISVAFSSSIASAAEEAKEKYLIGFNEQEAVSEFVEQIEANDDVAILSEEEEVEIELLHEFETIPVLSVELSPEDVDALELDPTISYIEEDAEVTTMAQSVPWGISRVQAPAAHNRGLTGSGVKVAVLDTGISTHPDLNIRGGASFVPGEPSTQDGNGHGTHVAGTIAALNNSIGVLGVAPSAELYAVKVLGASGSGSVSSIAQGLEWAGNNGMHVANLSLGSPSPSATLEQAVNSATSRGVLVVAASGNSGAGSISYPARYANAMAVGATDQNNNRASFSQYGAGLDIVAPGVNVQSTYPGSTYASLNGTSMATPHVAGVAALVKQKNPSWSNVQIRNHLKNTATGLGNTNLYGSGLVNAEAATR",
+    "proteome": "UP000001168",
+    "gene": "aprE",
+    "go_terms": [
+      {
+        "identifier": "GO:0004252",
+        "name": "serine-type endopeptidase activity",
+        "category": {
+          "code": "F",
+          "name": "molecular_function"
+        }
+      },
+      {
+        "identifier": "GO:0006508",
+        "name": "proteolysis",
+        "category": {
+          "code": "P",
+          "name": "biological_process"
+        }
+      },
+      {
+        "identifier": "GO:0008236",
+        "name": "serine-type peptidase activity",
+        "category": {
+          "code": "F",
+          "name": "molecular_function"
+        }
+      }
+    ],
+    "protein_evidence": 1,
+    "source_database": "reviewed",
+    "is_fragment": false,
+    "in_alphafold": true,
+    "in_bfvd": false,
+    "ida_accession": "14920bea6e4c2faf575c3884e0dce12d2d7e79c6",
+    "counters": {
+      "domain_architectures": 13213,
+      "entries": 23,
+      "isoforms": 0,
+      "proteomes": 1,
+      "sets": 2,
+      "structures": 2,
+      "taxa": 1,
+      "dbEntries": {
+        "cathgene3d": 2,
+        "ssf": 2,
+        "pfam": 2,
+        "profile": 1,
+        "cdd": 1,
+        "panther": 1,
+        "prints": 1,
+        "prosite": 3,
+        "interpro": 10
+      },
+      "proteome": 1,
+      "taxonomy": 1,
+      "similar_proteins": 13213
+    }
+  }
+}

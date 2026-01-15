@@ -1,0 +1,64 @@
+{
+  "metadata": {
+    "accession": "A0A017SEF3",
+    "id": "FOGH_ASPRC",
+    "source_organism": {
+      "taxId": "1388766",
+      "scientificName": "Aspergillus ruber (strain CBS 135680)",
+      "fullName": "Aspergillus ruber (strain CBS 135680)"
+    },
+    "name": "Prenyltransferase fogH",
+    "description": [
+      "Prenyltransferase; part of the gene cluster that mediates the biosynthesis of flavoglaucin and congeners (including aspergin, dihydroauroglaucin and auroglaucin), prenylated salicylaldehyde derivatives carrying a saturated or an unsaturated C-7 side chain (PubMed:32134669). The PKS fogA releases the carboxylic acid (8E,10E,12E)-3,5,7-trihydroxytetradeca-8,10,12-trienoic acid as its product, as well as derivatives with one and two double bonds (PubMed:32134669). FogA is indeed able to reduce the initial triketide, thus being at least partially responsible for the differently saturated heptyl side chains of flavoglaucin congeners (PubMed:32134669). The oxidoreductases fogB, fogC and fogD modify the nascent polyketide in fogA-bound form and, together, fogA, fogB, fogC and fogD are necessary for the formation of the aromatic core and the cyclized PKS products are released as salicyl alcohols (PubMed:32134669). In particular, fogB is responsible for oxidation of a hydroxyl group or reduction of remaining double bond(s) at the C-7 residue whereas fogD is probably involved in the reductive release of the modified PKS products (PubMed:32134669). The cytochrome P450 monooxygenase fogE is then responsible for the hydroxylation at C-3 of the benzene ring (PubMed:32134669). The fogE products are substrates of the prenyltransferase fogH and the prenylated benzyl alcohols are subsequently oxidized by the fogF to produce the final aryl aldehydes flavoglaucin and congeners (PubMed:32134669). The short-chain dehydrogenase fogG does not seem to be involved in the biosynthesis of the prenylated salicylaldehyde derivatives (PubMed:32134669)"
+    ],
+    "length": 434,
+    "sequence": "MALQTTNTWETLAQLLPSRNHDQDFWWKVTGRQLAVLLEAAGYPIERQYNTLLFHYHWAIPYLGPAPASGVAKWPSQLSVDGSPIEYSWKWNTKSKAPDVRYTMEPMSEFTGTKLDPLNQRAFRELLHKLSQFVPDVDLAPTDYFMSTLFDHDRSVLMKAVDDGVPLQFSSTALAFEFLDKGLLLKTYYAPRKLETGHFVLKDWDTAIRGYYPESKALDIVYEFLKTSPEGELMNPYHLAVDNVKDGRLKFYFQSPHRTFTSVREILTIGGRVQREGLEEQLLSLRDLLNALTGQSPDFPEDGEPPIVEEDVTADLDTDGHPELMSGYLYYFDIAPGAALPEIRFYVPIRRYCKSDLDLAQSLTAWMAANGRGTYCQQYLDLVHSLAEHREISKDRGLQRYIACLLAKNGEIEVTTYLAPETYEQVRRSQKTAV",
+    "proteome": "UP000019804",
+    "gene": "fogH",
+    "go_terms": [
+      {
+        "identifier": "GO:0016765",
+        "name": "transferase activity, transferring alkyl or aryl (other than methyl) groups",
+        "category": {
+          "code": "F",
+          "name": "molecular_function"
+        }
+      },
+      {
+        "identifier": "GO:0009820",
+        "name": "alkaloid metabolic process",
+        "category": {
+          "code": "P",
+          "name": "biological_process"
+        }
+      }
+    ],
+    "protein_evidence": 1,
+    "source_database": "reviewed",
+    "is_fragment": false,
+    "in_alphafold": true,
+    "in_bfvd": false,
+    "ida_accession": "2f91cebc48d962e82e81c1df3dfa751f197cda0f",
+    "counters": {
+      "domain_architectures": 3184,
+      "entries": 10,
+      "isoforms": 0,
+      "proteomes": 1,
+      "sets": 1,
+      "structures": 0,
+      "taxa": 1,
+      "dbEntries": {
+        "cdd": 1,
+        "pirsf": 1,
+        "panther": 1,
+        "sfld": 2,
+        "ncbifam": 1,
+        "pfam": 1,
+        "interpro": 3
+      },
+      "proteome": 1,
+      "taxonomy": 1,
+      "similar_proteins": 3184
+    }
+  }
+}

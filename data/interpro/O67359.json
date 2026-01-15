@@ -1,0 +1,67 @@
+{
+  "metadata": {
+    "accession": "O67359",
+    "id": "GPH_AQUAE",
+    "source_organism": {
+      "taxId": "224324",
+      "scientificName": "Aquifex aeolicus (strain VF5)",
+      "fullName": "Aquifex aeolicus (strain VF5)"
+    },
+    "name": "Phosphoglycolate phosphatase",
+    "description": [
+      "Specifically catalyzes the dephosphorylation of 2-phosphoglycolate"
+    ],
+    "length": 213,
+    "sequence": "MRVILFDLDGTLIDSAKDIALALEKTLKELGLEEYYPDNVTKYIGGGVRALLEKVLKDKFREEYVEVFRKHYLENPVVYTKPYPEIPYTLEALKSKGFKLAVVSNKLEELSKKILDILNLSGYFDLIVGGDTFGEKKPSPTPVLKTLEILGEEPEKALIVGDTDADIEAGKRAGTKTALALWGYVKLNSQIPDFTLSRPSDLVKLMDNHIVEF",
+    "proteome": "UP000000798",
+    "gene": "gph",
+    "go_terms": [
+      {
+        "identifier": "GO:0008967",
+        "name": "phosphoglycolate phosphatase activity",
+        "category": {
+          "code": "F",
+          "name": "molecular_function"
+        }
+      },
+      {
+        "identifier": "GO:0005975",
+        "name": "carbohydrate metabolic process",
+        "category": {
+          "code": "P",
+          "name": "biological_process"
+        }
+      }
+    ],
+    "protein_evidence": 1,
+    "source_database": "reviewed",
+    "is_fragment": false,
+    "in_alphafold": true,
+    "in_bfvd": false,
+    "ida_accession": "7c618a5a1b4907fd1b81ed0bddc341d92e965caa",
+    "counters": {
+      "domain_architectures": 88292,
+      "entries": 20,
+      "isoforms": 0,
+      "proteomes": 1,
+      "sets": 2,
+      "structures": 2,
+      "taxa": 1,
+      "dbEntries": {
+        "ssf": 1,
+        "cdd": 1,
+        "cathgene3d": 2,
+        "hamap": 1,
+        "sfld": 3,
+        "panther": 1,
+        "pfam": 1,
+        "ncbifam": 2,
+        "prints": 1,
+        "interpro": 7
+      },
+      "proteome": 1,
+      "taxonomy": 1,
+      "similar_proteins": 88292
+    }
+  }
+}

@@ -1,0 +1,716 @@
+{
+  "entryType": "UniProtKB reviewed (Swiss-Prot)",
+  "primaryAccession": "A0A017SEF3",
+  "uniProtkbId": "FOGH_ASPRC",
+  "entryAudit": {
+    "firstPublicDate": "2022-10-12",
+    "lastAnnotationUpdateDate": "2025-02-05",
+    "lastSequenceUpdateDate": "2014-06-11",
+    "entryVersion": 33,
+    "sequenceVersion": 1
+  },
+  "annotationScore": 3.0,
+  "organism": {
+    "scientificName": "Aspergillus ruber (strain CBS 135680)",
+    "taxonId": 1388766,
+    "lineage": [
+      "Eukaryota",
+      "Fungi",
+      "Dikarya",
+      "Ascomycota",
+      "Pezizomycotina",
+      "Eurotiomycetes",
+      "Eurotiomycetidae",
+      "Eurotiales",
+      "Aspergillaceae",
+      "Aspergillus",
+      "Aspergillus subgen. Aspergillus"
+    ]
+  },
+  "proteinExistence": "1: Evidence at protein level",
+  "proteinDescription": {
+    "recommendedName": {
+      "fullName": {
+        "evidences": [
+          {
+            "evidenceCode": "ECO:0000303",
+            "source": "PubMed",
+            "id": "32134669"
+          }
+        ],
+        "value": "Prenyltransferase fogH"
+      },
+      "ecNumbers": [
+        {
+          "evidences": [
+            {
+              "evidenceCode": "ECO:0000269",
+              "source": "PubMed",
+              "id": "32134669"
+            }
+          ],
+          "value": "2.5.1.-"
+        }
+      ]
+    },
+    "alternativeNames": [
+      {
+        "fullName": {
+          "evidences": [
+            {
+              "evidenceCode": "ECO:0000303",
+              "source": "PubMed",
+              "id": "32134669"
+            }
+          ],
+          "value": "Flavoglaucin biosynthesis cluster protein H"
+        }
+      }
+    ]
+  },
+  "genes": [
+    {
+      "geneName": {
+        "evidences": [
+          {
+            "evidenceCode": "ECO:0000303",
+            "source": "PubMed",
+            "id": "32134669"
+          }
+        ],
+        "value": "fogH"
+      },
+      "orfNames": [
+        {
+          "value": "EURHEDRAFT_530727"
+        }
+      ]
+    }
+  ],
+  "comments": [
+    {
+      "texts": [
+        {
+          "evidences": [
+            {
+              "evidenceCode": "ECO:0000269",
+              "source": "PubMed",
+              "id": "32134669"
+            }
+          ],
+          "value": "Prenyltransferase; part of the gene cluster that mediates the biosynthesis of flavoglaucin and congeners (including aspergin, dihydroauroglaucin and auroglaucin), prenylated salicylaldehyde derivatives carrying a saturated or an unsaturated C-7 side chain (PubMed:32134669). The PKS fogA releases the carboxylic acid (8E,10E,12E)-3,5,7-trihydroxytetradeca-8,10,12-trienoic acid as its product, as well as derivatives with one and two double bonds (PubMed:32134669). FogA is indeed able to reduce the initial triketide, thus being at least partially responsible for the differently saturated heptyl side chains of flavoglaucin congeners (PubMed:32134669). The oxidoreductases fogB, fogC and fogD modify the nascent polyketide in fogA-bound form and, together, fogA, fogB, fogC and fogD are necessary for the formation of the aromatic core and the cyclized PKS products are released as salicyl alcohols (PubMed:32134669). In particular, fogB is responsible for oxidation of a hydroxyl group or reduction of remaining double bond(s) at the C-7 residue whereas fogD is probably involved in the reductive release of the modified PKS products (PubMed:32134669). The cytochrome P450 monooxygenase fogE is then responsible for the hydroxylation at C-3 of the benzene ring (PubMed:32134669). The fogE products are substrates of the prenyltransferase fogH and the prenylated benzyl alcohols are subsequently oxidized by the fogF to produce the final aryl aldehydes flavoglaucin and congeners (PubMed:32134669). The short-chain dehydrogenase fogG does not seem to be involved in the biosynthesis of the prenylated salicylaldehyde derivatives (PubMed:32134669)"
+        }
+      ],
+      "commentType": "FUNCTION"
+    },
+    {
+      "commentType": "BIOPHYSICOCHEMICAL PROPERTIES",
+      "kineticParameters": {
+        "michaelisConstants": [
+          {
+            "constant": 0.07,
+            "unit": "mM",
+            "substrate": "violaceoid C",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000269",
+                "source": "PubMed",
+                "id": "32134669"
+              }
+            ]
+          },
+          {
+            "constant": 0.09,
+            "unit": "mM",
+            "substrate": "2-heptyl-1-(hydroxymethyl)cyclohexa-2,5-diene-3,6-dione",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000269",
+                "source": "PubMed",
+                "id": "32134669"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "texts": [
+        {
+          "evidences": [
+            {
+              "evidenceCode": "ECO:0000269",
+              "source": "PubMed",
+              "id": "32134669"
+            }
+          ],
+          "value": "Secondary metabolite biosynthesis"
+        }
+      ],
+      "commentType": "PATHWAY"
+    },
+    {
+      "texts": [
+        {
+          "evidences": [
+            {
+              "evidenceCode": "ECO:0000269",
+              "source": "PubMed",
+              "id": "32134669"
+            }
+          ],
+          "value": "Leads to the accumulation of the unprenylated derivatives violaceoid C and violaceoid A"
+        }
+      ],
+      "commentType": "DISRUPTION PHENOTYPE"
+    },
+    {
+      "texts": [
+        {
+          "evidences": [
+            {
+              "evidenceCode": "ECO:0000305"
+            }
+          ],
+          "value": "Belongs to the tryptophan dimethylallyltransferase family"
+        }
+      ],
+      "commentType": "SIMILARITY"
+    }
+  ],
+  "features": [
+    {
+      "type": "Chain",
+      "location": {
+        "start": {
+          "value": 1,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 434,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "Prenyltransferase fogH",
+      "featureId": "PRO_0000456595"
+    },
+    {
+      "type": "Binding site",
+      "location": {
+        "start": {
+          "value": 86,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 86,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "featureCrossReferences": [
+        {
+          "database": "ChEBI",
+          "id": "CHEBI:57912"
+        }
+      ],
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0000250",
+          "source": "UniProtKB",
+          "id": "Q50EL0"
+        }
+      ],
+      "ligand": {
+        "name": "L-tryptophan",
+        "id": "ChEBI:CHEBI:57912"
+      }
+    },
+    {
+      "type": "Binding site",
+      "location": {
+        "start": {
+          "value": 101,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 101,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0000250",
+          "source": "UniProtKB",
+          "id": "Q50EL0"
+        }
+      ],
+      "ligand": {
+        "name": "substrate"
+      }
+    },
+    {
+      "type": "Binding site",
+      "location": {
+        "start": {
+          "value": 248,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 248,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0000250",
+          "source": "UniProtKB",
+          "id": "Q50EL0"
+        }
+      ],
+      "ligand": {
+        "name": "substrate"
+      }
+    },
+    {
+      "type": "Binding site",
+      "location": {
+        "start": {
+          "value": 250,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 250,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0000250",
+          "source": "UniProtKB",
+          "id": "Q50EL0"
+        }
+      ],
+      "ligand": {
+        "name": "substrate"
+      }
+    },
+    {
+      "type": "Binding site",
+      "location": {
+        "start": {
+          "value": 252,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 252,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0000250",
+          "source": "UniProtKB",
+          "id": "Q50EL0"
+        }
+      ],
+      "ligand": {
+        "name": "substrate"
+      }
+    },
+    {
+      "type": "Binding site",
+      "location": {
+        "start": {
+          "value": 346,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 346,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0000250",
+          "source": "UniProtKB",
+          "id": "Q50EL0"
+        }
+      ],
+      "ligand": {
+        "name": "substrate"
+      }
+    }
+  ],
+  "keywords": [
+    {
+      "id": "KW-1185",
+      "category": "Technical term",
+      "name": "Reference proteome"
+    },
+    {
+      "id": "KW-0808",
+      "category": "Molecular function",
+      "name": "Transferase"
+    }
+  ],
+  "references": [
+    {
+      "referenceNumber": 1,
+      "citation": {
+        "id": "24811710",
+        "citationType": "journal article",
+        "authors": [
+          "Kis-Papo T.",
+          "Weig A.R.",
+          "Riley R.",
+          "Persoh D.",
+          "Salamov A.",
+          "Sun H.",
+          "Lipzen A.",
+          "Wasser S.P.",
+          "Rambold G.",
+          "Grigoriev I.V.",
+          "Nevo E."
+        ],
+        "citationCrossReferences": [
+          {
+            "database": "PubMed",
+            "id": "24811710"
+          },
+          {
+            "database": "DOI",
+            "id": "10.1038/ncomms4745"
+          }
+        ],
+        "title": "Genomic adaptations of the halophilic Dead Sea filamentous fungus Eurotium rubrum.",
+        "publicationDate": "2014",
+        "journal": "Nat. Commun.",
+        "firstPage": "3745",
+        "lastPage": "3745",
+        "volume": "5"
+      },
+      "referencePositions": [
+        "NUCLEOTIDE SEQUENCE [LARGE SCALE GENOMIC DNA]"
+      ],
+      "referenceComments": [
+        {
+          "value": "CBS 135680",
+          "type": "STRAIN"
+        }
+      ]
+    },
+    {
+      "referenceNumber": 2,
+      "citation": {
+        "id": "32134669",
+        "citationType": "journal article",
+        "authors": [
+          "Nies J.",
+          "Ran H.",
+          "Wohlgemuth V.",
+          "Yin W.B.",
+          "Li S.M."
+        ],
+        "citationCrossReferences": [
+          {
+            "database": "PubMed",
+            "id": "32134669"
+          },
+          {
+            "database": "DOI",
+            "id": "10.1021/acs.orglett.0c00440"
+          }
+        ],
+        "title": "Biosynthesis of the prenylated salicylaldehyde flavoglaucin requires temporary reduction to salicyl alcohol for decoration before reoxidation to the final product.",
+        "publicationDate": "2020",
+        "journal": "Org. Lett.",
+        "firstPage": "2256",
+        "lastPage": "2260",
+        "volume": "22"
+      },
+      "referencePositions": [
+        "FUNCTION",
+        "DISRUPTION PHENOTYPE",
+        "CATALYTIC ACTIVITY",
+        "BIOPHYSICOCHEMICAL PROPERTIES",
+        "PATHWAY"
+      ]
+    }
+  ],
+  "uniProtKBCrossReferences": [
+    {
+      "database": "EMBL",
+      "id": "KK088422",
+      "properties": [
+        {
+          "key": "ProteinId",
+          "value": "EYE95342.1"
+        },
+        {
+          "key": "Status",
+          "value": "-"
+        },
+        {
+          "key": "MoleculeType",
+          "value": "Genomic_DNA"
+        }
+      ]
+    },
+    {
+      "database": "AlphaFoldDB",
+      "id": "A0A017SEF3",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "SMR",
+      "id": "A0A017SEF3",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "STRING",
+      "id": "1388766.A0A017SEF3",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "HOGENOM",
+      "id": "CLU_037431_2_0_1",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "OrthoDB",
+      "id": "3354387at2759",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "Proteomes",
+      "id": "UP000019804",
+      "properties": [
+        {
+          "key": "Component",
+          "value": "Unassembled WGS sequence"
+        }
+      ]
+    },
+    {
+      "database": "GO",
+      "id": "GO:0004659",
+      "properties": [
+        {
+          "key": "GoTerm",
+          "value": "F:prenyltransferase activity"
+        },
+        {
+          "key": "GoEvidenceType",
+          "value": "IEA:TreeGrafter"
+        }
+      ]
+    },
+    {
+      "database": "GO",
+      "id": "GO:0009820",
+      "properties": [
+        {
+          "key": "GoTerm",
+          "value": "P:alkaloid metabolic process"
+        },
+        {
+          "key": "GoEvidenceType",
+          "value": "IEA:InterPro"
+        }
+      ]
+    },
+    {
+      "database": "CDD",
+      "id": "cd13929",
+      "properties": [
+        {
+          "key": "EntryName",
+          "value": "PT-DMATS_CymD"
+        },
+        {
+          "key": "MatchStatus",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "database": "InterPro",
+      "id": "IPR033964",
+      "properties": [
+        {
+          "key": "EntryName",
+          "value": "Aro_prenylTrfase"
+        }
+      ]
+    },
+    {
+      "database": "InterPro",
+      "id": "IPR017795",
+      "properties": [
+        {
+          "key": "EntryName",
+          "value": "Aro_prenylTrfase_DMATS"
+        }
+      ]
+    },
+    {
+      "database": "InterPro",
+      "id": "IPR012148",
+      "properties": [
+        {
+          "key": "EntryName",
+          "value": "DMATS-type_fun"
+        }
+      ]
+    },
+    {
+      "database": "NCBIfam",
+      "id": "TIGR03429",
+      "properties": [
+        {
+          "key": "EntryName",
+          "value": "arom_pren_DMATS"
+        },
+        {
+          "key": "MatchStatus",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "database": "PANTHER",
+      "id": "PTHR40627",
+      "properties": [
+        {
+          "key": "EntryName",
+          "value": "INDOLE PRENYLTRANSFERASE TDIB-RELATED"
+        },
+        {
+          "key": "MatchStatus",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "database": "PANTHER",
+      "id": "PTHR40627:SF4",
+      "properties": [
+        {
+          "key": "EntryName",
+          "value": "PRENYLTRANSFERASE ASQH1-RELATED"
+        },
+        {
+          "key": "MatchStatus",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "database": "Pfam",
+      "id": "PF11991",
+      "properties": [
+        {
+          "key": "EntryName",
+          "value": "Trp_DMAT"
+        },
+        {
+          "key": "MatchStatus",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "database": "PIRSF",
+      "id": "PIRSF000509",
+      "properties": [
+        {
+          "key": "EntryName",
+          "value": "Trp_DMAT"
+        },
+        {
+          "key": "MatchStatus",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "database": "SFLD",
+      "id": "SFLDS00036",
+      "properties": [
+        {
+          "key": "EntryName",
+          "value": "Aromatic_Prenyltransferase"
+        },
+        {
+          "key": "MatchStatus",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "database": "SFLD",
+      "id": "SFLDG01162",
+      "properties": [
+        {
+          "key": "EntryName",
+          "value": "I"
+        },
+        {
+          "key": "MatchStatus",
+          "value": "1"
+        }
+      ]
+    }
+  ],
+  "sequence": {
+    "value": "MALQTTNTWETLAQLLPSRNHDQDFWWKVTGRQLAVLLEAAGYPIERQYNTLLFHYHWAIPYLGPAPASGVAKWPSQLSVDGSPIEYSWKWNTKSKAPDVRYTMEPMSEFTGTKLDPLNQRAFRELLHKLSQFVPDVDLAPTDYFMSTLFDHDRSVLMKAVDDGVPLQFSSTALAFEFLDKGLLLKTYYAPRKLETGHFVLKDWDTAIRGYYPESKALDIVYEFLKTSPEGELMNPYHLAVDNVKDGRLKFYFQSPHRTFTSVREILTIGGRVQREGLEEQLLSLRDLLNALTGQSPDFPEDGEPPIVEEDVTADLDTDGHPELMSGYLYYFDIAPGAALPEIRFYVPIRRYCKSDLDLAQSLTAWMAANGRGTYCQQYLDLVHSLAEHREISKDRGLQRYIACLLAKNGEIEVTTYLAPETYEQVRRSQKTAV",
+    "length": 434,
+    "molWeight": 49632,
+    "crc64": "58C23F095C4D2201",
+    "md5": "6A4B9C68BAF479692B85113A5B19AA8D"
+  },
+  "extraAttributes": {
+    "countByCommentType": {
+      "FUNCTION": 1,
+      "BIOPHYSICOCHEMICAL PROPERTIES": 1,
+      "PATHWAY": 1,
+      "DISRUPTION PHENOTYPE": 1,
+      "SIMILARITY": 1
+    },
+    "countByFeatureType": {
+      "Chain": 1,
+      "Binding site": 6
+    },
+    "uniParcId": "UPI000436E1AE"
+  }
+}
